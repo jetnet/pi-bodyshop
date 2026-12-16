@@ -61,7 +61,7 @@ sequenceDiagram
     Note over B: 1. collect overrides: global, then model
     Note over B: 2. possible cache refresh (output limit ≤ 16): keep the limit
     Note over B: 3. skip fields the SDK moves into the URL or overwrites
-    Note over B: 4. apply the rest; skip paths through arrays or scalars
+    Note over B: 4. apply the rest, skip paths through arrays or scalars
     B-->>You: warning the first time an override is skipped
     B->>P: rewritten payload (recorded for /body last)
     P->>S: payload, after any later extensions
